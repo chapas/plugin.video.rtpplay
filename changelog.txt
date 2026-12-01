@@ -1,3 +1,9 @@
+Version 7.0.2 (30/11/2026)
+- Alphabetical category pagination (next/previous page browsing)
+- Prefer HLS for playback
+- Use drm_legacy for Widevine on Kodi 22
+- Fork build maintained by chapas, includes fixes not yet merged upstream
+
 Version 7.0.0 (08/10/2026)
 - Use the RTP Play website instead of the mobile app API, which no longer accepts requests
 - Support DRM protected content (RTP2 live and most on demand TV) through inputstream.adaptive and Widevine
